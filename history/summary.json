@@ -13,7 +13,7 @@
     "time": 2522,
     "timeDay": 757,
     "timeWeek": 1751,
-    "timeMonth": 2516,
+    "timeMonth": 2577,
     "timeYear": 2522,
     "dailyMinutesDown": {
       "2026-09-12": 116,
@@ -36,7 +36,7 @@
     "time": 2305,
     "timeDay": 304,
     "timeWeek": 1438,
-    "timeMonth": 1721,
+    "timeMonth": 1751,
     "timeYear": 2305,
     "dailyMinutesDown": {
       "2026-09-12": 116,
@@ -50,23 +50,25 @@
     "url": "https://teranegin.com/wp-json/wc/store/v1/cart",
     "icon": "https://icons.duckduckgo.com/ip3/teranegin.com.ico",
     "slug": "store-api-cart",
-    "status": "down",
-    "uptime": "98.59%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.59%",
-    "time": 1527,
-    "timeDay": 597,
-    "timeWeek": 1071,
-    "timeMonth": 1152,
-    "timeYear": 1527,
+    "status": "up",
+    "uptime": "97.94%",
+    "uptimeDay": "47.79%",
+    "uptimeWeek": "92.54%",
+    "uptimeMonth": "98.28%",
+    "uptimeYear": "97.94%",
+    "time": 1520,
+    "timeDay": 700,
+    "timeWeek": 1053,
+    "timeMonth": 1139,
+    "timeYear": 1520,
     "dailyMinutesDown": {
       "2026-09-12": 195,
       "2026-09-13": 557,
       "2026-09-14": 38,
       "2026-09-15": 514,
-      "2026-09-17": 285
+      "2026-09-17": 285,
+      "2026-11-29": 134,
+      "2026-11-28": 617
     }
   }
 ]
