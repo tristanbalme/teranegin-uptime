@@ -51,13 +51,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/teranegin.com.ico",
     "slug": "store-api-cart",
     "status": "down",
-    "uptime": "96.18%",
-    "uptimeDay": "76.78%",
-    "uptimeWeek": "77.88%",
-    "uptimeMonth": "91.05%",
-    "uptimeYear": "96.18%",
+    "uptime": "96.14%",
+    "uptimeDay": "76.70%",
+    "uptimeWeek": "77.40%",
+    "uptimeMonth": "90.94%",
+    "uptimeYear": "96.14%",
     "time": 1374,
-    "timeDay": 592,
+    "timeDay": 711,
     "timeWeek": 987,
     "timeMonth": 1035,
     "timeYear": 1374,
@@ -76,7 +76,7 @@
       "2026-12-18": 115,
       "2026-12-17": 16,
       "2026-12-19": 334,
-      "2026-12-20": 0
+      "2026-12-20": 49
     }
   }
 ]
