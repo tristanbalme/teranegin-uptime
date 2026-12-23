@@ -1,7 +1,7 @@
 url: https://teranegin.com/wp-json/wc/store/v1/cart
-status: up
+status: down
 code: 200
-responseTime: 1204
-lastUpdated: 2026-12-22T08:48:59.121Z
+responseTime: 244
+lastUpdated: 2026-12-23T03:02:25.398Z
 startTime: 2026-09-11T01:06:03.613Z
 generator: Upptime <https://github.com/upptime/upptime>
